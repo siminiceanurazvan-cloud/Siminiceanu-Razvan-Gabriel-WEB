@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Sistem-Gestiune-Studenti",
+        "description": "Aplicație desktop dezvoltată în Java pentru gestionarea notelor și a absențelor studenților din cadrul facultății.",
+        "language": "Java",
+        "stargazers_count": 3,
+        "forks_count": 1,
+        "html_url": "#",
+        "updated_at": "2026-05-15T10:00:00Z",
+        "fork": false
+    },
+    {
+        "name": "Algoritmi-Grafuri-CPP",
+        "description": "Implementarea algoritmilor Dijkstra și Kruskal pentru determinarea drumului minim. Proiect pentru cursul de Structuri de Date.",
+        "language": "C++",
+        "stargazers_count": 5,
+        "forks_count": 0,
+        "html_url": "#",
+        "updated_at": "2026-04-20T14:30:00Z",
+        "fork": false
+    },
+    {
+        "name": "Baza-de-Date-Magazin",
+        "description": "Proiectare și interogare bază de date relațională folosind MySQL, incluzând proceduri stocate și triggere.",
+        "language": "SQL",
+        "stargazers_count": 2,
+        "forks_count": 0,
+        "html_url": "#",
+        "updated_at": "2026-03-10T09:15:00Z",
+        "fork": false
+    },
+    {
+        "name": "Calculator-Interfata-Grafica",
+        "description": "Un calculator simplu cu interfață grafică (GUI) realizat în C# folosind Windows Forms.",
+        "language": "C#",
+        "stargazers_count": 1,
+        "forks_count": 0,
+        "html_url": "#",
+        "updated_at": "2026-02-05T11:45:00Z",
+        "fork": false
+    },
+    {
+        "name": "Aplicatie-Weather-API",
+        "description": "Proiect web simplu care utilizează un API extern pentru a afișa prognoza meteo în timp real pentru orice oraș selectat.",
+        "language": "JavaScript",
+        "stargazers_count": 4,
+        "forks_count": 2,
+        "html_url": "#",
+        "updated_at": "2026-01-15T16:20:00Z",
+        "fork": false
+    },
+    {
+        "name": "Analiza-Date-Python",
+        "description": "Script Python dezvoltat pentru analiza statistică a unor seturi de date, utilizând bibliotecile Pandas și Matplotlib.",
+        "language": "Python",
+        "stargazers_count": 6,
+        "forks_count": 1,
+        "html_url": "#",
+        "updated_at": "2025-12-10T13:10:00Z",
+        "fork": false
+    }
+]

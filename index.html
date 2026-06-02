@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofoliu Web Dinamic - ULBS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <img src="https://github.com/siminiceanurazvan-cloud.png" id="profile-img" alt="Poza Profil" class="profile-avatar">
+            <h1 class="main-title">Siminiceanu Răzvan Gabriel</h1>
+            <p class="profile-subtitle">Student Tehnologia Informației | Web & Software Developer</p>
+            <p class="header-description">
+                Sunt un student pasionat de tehnologie și dezvoltare web din cadrul ULBS. Îmi place să transform problemele complexe în soluții digitale curate, eficiente și intuitive.
+            </p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        
+        <div class="info-grid">
+            <div class="info-card">
+                <div class="card-body">
+                    <div class="card-title-container">
+                        <span class="card-icon">💼</span>
+                        <h2 class="card-main-heading">Experiență de muncă</h2>
+                    </div>
+                    <p class="badge-status">Momentan niciuna</p>
+                    <p class="card-text">
+                        Sunt la începutul drumului meu profesional. Îmi concentrez energia pe asimilarea conceptelor tehnice din cadrul facultății și pe dezvoltarea de proiecte personale pentru a-mi clădi o bază practică solidă.
+                    </p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-body">
+                    <div class="card-title-container">
+                        <span class="card-icon">🎓</span>
+                        <h2 class="card-main-heading">Educație</h2>
+                    </div>
+                    <h3 class="card-title">Facultatea de Inginerie</h3>
+                    <p class="badge-institution">Universitatea „Lucian Blaga” din Sibiu (ULBS)</p>
+                    <p class="badge-date">În curs de desfășurare</p>
+                    <p class="card-text">
+                        Studiul algoritmilor, structurilor de date și al fundamentelor ingineriei software. Formarea unei gândiri analitice orientate spre rezolvarea eficientă a problemelor.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <section class="portfolio-section">
+            <h2 class="section-title">Proiecte Personale (GitHub)</h2>
+            <p class="section-subtitle">Proiecte preluate dinamic prin intermediul GitHub API, sortate după ultima actualizare.</p>
+            
+            <div class="search-container">
+                <div class="search-wrapper">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="searchInput" placeholder="Caută un proiect după nume sau limbaj de programare..." class="search-input">
+                </div>
+            </div>
+
+            <div id="loading" class="loader"></div>
+            
+            <div id="error-message" class="hidden"></div>
+
+            <div id="portfolio-grid" class="portfolio-grid"></div>
+
+            <div class="button-container">
+                <button id="loadMoreBtn" class="hidden btn-load-more">
+                    Încarcă mai multe proiecte
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        &copy; 2026 Siminiceanu Răzvan Gabriel - Facultatea de Inginerie, ULBS. Proiect de Semestru.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
